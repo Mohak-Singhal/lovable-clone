@@ -6,7 +6,6 @@ public record MemberResponse(
         Long userId,
         String name,
         String email,
-        String avatarUrl,
-        ProjectRole  role
+        ProjectRole projectRole
 ) {
 }

@@ -1,4 +1,7 @@
 package com.pojects.lovable_clone.enums;
 
-public class ProjectRole {
+public enum ProjectRole {
+    OWNER,
+    EDITOR,
+    VIEWER
 }

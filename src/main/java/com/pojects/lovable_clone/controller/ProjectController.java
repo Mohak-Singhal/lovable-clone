@@ -1,9 +1,11 @@
-package com.pojects.lovable_clone.service;
+package com.pojects.lovable_clone.controller;
+
+import com.pojects.lovable_clone.service.ProjectService;
 
 
 import com.pojects.lovable_clone.dto.project.ProjectRequest;
 import com.pojects.lovable_clone.dto.project.ProjectResponse;
-import com.pojects.lovable_clone.dto.project.ProjectSumaryResponse;
+import com.pojects.lovable_clone.dto.project.ProjectSummaryResponse;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -18,7 +20,7 @@ public class ProjectController {
     private final ProjectService projectservice;
 
     @GetMapping
-    public ResponseEntity<List<ProjectSumaryResponse>> getMyProjects(){
+    public ResponseEntity<List<ProjectSummaryResponse>> getMyProjects(){
         Long userId =1L;
         return ResponseEntity.ok(projectservice.getUserProjects(userId));
 

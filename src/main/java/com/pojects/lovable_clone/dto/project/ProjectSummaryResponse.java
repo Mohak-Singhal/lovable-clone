@@ -2,9 +2,9 @@ package com.pojects.lovable_clone.dto.project;
 
 import java.time.Instant;
 
-public record ProjectSumaryResponse (
+public record ProjectSummaryResponse (
         Long id,
-        String name,
+        String projectName,
         Instant createdAt,
         Instant updatedAt
 ){
